@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: lightcoral;
+}
+header{
+    text-align: center;
+    background-color: palevioletred;
+    padding: 20px;
+    color: white;
+}
+header p{
+    color: black;
+}
+nav{
+     background-color: red;
+     text-align: center;
+     padding: 15px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+.main{
+    display: grid;
+    grid-template-columns: 1fr ;
+    gap: 20px;
+    margin: 10px;
+
+}
+.section{
+    background-color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 30px;
+}
+img{
+    padding: 20px;
+    box-shadow: 10px 10px 7px gray;
+    border-radius: 50px;
+
+}
+.section h3{
+    font-style: italic;
+    font-size: 40px;
+}
+.section p{
+    text-align: center;
+
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+@media(min-width: 600px){
+    .main{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+}
+@media(min-width: 900px) {
+    .main{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    
+}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>WELCOME TO RESPONSIVE WEB DESIGN</h1>
+        <P>We have completed responsive web design for mobile, tablet and desktop</P>
+    </header>
+    <nav>
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">Services</a>
+        <a href="">Contact</a>
+        
+    </nav>
+    <main>
+        <div class="main">
+            <div class="section">
+                <img src="https://picsum.photos/536/354" alt="">
+                <h3>Graphes</h3>
+                <p>Graphes is very testy</p>
+            </div>
+            <div class="section">
+               <img src="https://picsum.photos/id/237/536/354" alt=""> 
+               <h3>Dog</h3>
+               <p>Dog is so cute</p>
+            </div>
+            <div class="section">
+                <img src="https://picsum.photos/536/355" alt="">
+                <h3>Bridge</h3>
+                <p>Bridge is so long and beautiful</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>@copy right college students made this project. Address KLE campus 1 year 2nd semester BCA B section students </p>
+    </footer>
+</body>
+</html>
